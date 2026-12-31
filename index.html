@@ -1,4 +1,87 @@
----
-layout: home
-# Index page
----
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<meta name="description" content="Independent security testing for web applications and APIs by 0xs4h4.">
+<title>0xs4h4 — Independent Security Testing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090b10;--surface:#10141c;--surface2:#151b25;--line:#252d39;--ink:#f2f4f7;--muted:#929ba9;--blue:#8aaeff;--lime:#c8f169;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}.brand{font-size:19px;font-weight:800;letter-spacing:-1px}.brand span{color:var(--blue)}nav{display:flex;align-items:center;gap:32px;color:#aab2bf;font-size:12px;font-weight:600}nav a:hover{color:white}.nav-cta{padding:11px 16px;border:1px solid #414b5b;border-radius:3px;color:white}
+.hero{min-height:680px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:86px 0 100px;position:relative}.eyebrow{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--lime)}h1{font-size:clamp(54px,7.2vw,92px);line-height:.98;letter-spacing:-.085em;margin:28px 0 26px;font-weight:700;max-width:720px}h1 span{color:var(--blue)}.hero-copy{font-size:16px;line-height:1.9;color:#a6afbd;max-width:550px}.actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:18px;padding:15px 19px;background:var(--lime);color:#10140b;font-size:12px;font-weight:800;border:1px solid var(--lime);transition:.2s}.button:hover{transform:translateY(-2px);background:#d9ff83}.button.ghost{background:transparent;color:#e9edf4;border-color:#394352}.button.ghost:hover{background:#151b25}.hero-meta{display:flex;gap:26px;margin-top:58px;color:#77818f;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase}.hero-meta span{display:flex;align-items:center;gap:8px}.hero-meta span:before{content:"";width:5px;height:5px;background:var(--lime);border-radius:50%}
+.visual{position:relative;min-height:440px;border:1px solid #293342;background:linear-gradient(145deg,#121923,#0c1017 68%);padding:25px;overflow:hidden}.visual:before{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(138,174,255,.12);border-radius:50%;right:-190px;top:-170px;box-shadow:0 0 0 45px rgba(138,174,255,.025),0 0 0 90px rgba(138,174,255,.02)}.visual-head{position:relative;display:flex;justify-content:space-between;border-bottom:1px solid #28313e;padding-bottom:18px;font:10px var(--mono);letter-spacing:.08em;color:#9ba8ba}.status{color:var(--lime)}.map{height:235px;position:relative;margin:22px 0;background-image:linear-gradient(rgba(133,158,194,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(133,158,194,.07) 1px,transparent 1px);background-size:29px 29px}.map svg{width:100%;height:100%;position:absolute;inset:0}.scanline{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--blue),transparent);box-shadow:0 0 16px var(--blue)}.visual-foot{display:flex;justify-content:space-between;align-items:end;position:relative}.visual-foot strong{font-size:21px;letter-spacing:-1px}.visual-foot small{display:block;margin-top:6px;color:#8390a1;font:9px var(--mono);letter-spacing:.1em}.visual-foot .code{color:var(--lime);font:10px var(--mono);text-align:right;line-height:1.8}
+section{padding:105px 0;border-top:1px solid rgba(255,255,255,.08)}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.section-id{font:10px var(--mono);color:var(--lime);letter-spacing:.12em}.section-title{font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-.065em;margin:14px 0 0}.section-desc{max-width:410px;color:var(--muted);font-size:13px;line-height:1.9;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.service{padding:28px 28px 30px 0;border-right:1px solid var(--line)}.service+.service{padding-left:28px}.service:last-child{border-right:0}.service .num{font:10px var(--mono);color:var(--blue)}.service h3{font-size:20px;letter-spacing:-.04em;margin:34px 0 12px}.service p{font-size:12px;line-height:1.9;color:var(--muted);max-width:290px;margin:0}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.package{min-height:405px;padding:27px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}.package.featured{background:#121a26;border-color:#536b8e}.package-label{font:10px var(--mono);letter-spacing:.1em;color:var(--blue)}.package h3{font-size:22px;letter-spacing:-.05em;margin:20px 0 8px}.depth{font:10px var(--mono);color:var(--lime);margin-bottom:20px}.package ul{padding-left:17px;margin:0;color:#a7b0bd;font-size:12px;line-height:2}.package li{padding-left:3px}.package-note{margin:auto 0 0;padding-top:20px;border-top:1px solid var(--line);color:#788493;font-size:11px;line-height:1.7}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.step{border-top:1px solid #52647e;padding-top:17px}.step small{font:10px var(--mono);color:var(--lime)}.step h3{font-size:17px;margin:18px 0 9px}.step p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.report{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}.report-item{padding:25px 28px;background:var(--surface);border-bottom:1px solid var(--line)}.report-item:nth-child(odd){border-right:1px solid var(--line)}.report-item:nth-last-child(-n+2){border-bottom:0}.report-item h3{font-size:14px;margin:0 0 8px}.report-item p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.approach{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.approach h2{font-size:clamp(34px,4vw,50px);letter-spacing:-.06em;line-height:1.05;margin:16px 0}.approach p{font-size:14px;line-height:2;color:#a5afbd;margin:0;max-width:600px}
+.contact{padding:70px;background:#c8f169;color:#11170b;display:flex;justify-content:space-between;align-items:center;gap:35px}.contact .section-id{color:#384b1a}.contact h2{font-size:clamp(38px,5vw,62px);letter-spacing:-.075em;line-height:1;margin:17px 0}.contact p{font-size:12px;line-height:1.8;max-width:460px;color:#39472a}.contact .button{background:#10150d;color:#efffd0;border-color:#10150d;white-space:nowrap}.contact .button:hover{background:#27351b}
+footer{padding:28px 0 40px;display:flex;justify-content:space-between;gap:20px;color:#6f7987;font:10px var(--mono)}footer a{color:#aeb8c6}
+@media(max-width:800px){.wrap{width:min(100% - 38px,620px)}nav{gap:16px}nav a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr;gap:35px;padding:70px 0}.visual{min-height:380px}.section-top{display:block}.section-desc{margin-top:18px}.services,.packages{grid-template-columns:1fr}.service,.service+.service{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}.service:last-child{border-bottom:0}.service h3{margin:18px 0 8px}.package{min-height:0}.package-note{margin-top:25px}.process{grid-template-columns:repeat(2,1fr);row-gap:35px}.approach{grid-template-columns:1fr;gap:12px}.contact{padding:40px 28px;display:block}.contact .button{margin-top:18px}section{padding:75px 0}}
+@media(max-width:480px){.wrap{width:calc(100% - 36px)}header{height:68px}.hero{padding:60px 0 70px}h1{font-size:57px}.hero-meta{gap:12px;flex-wrap:wrap;margin-top:38px}.visual{padding:18px;min-height:350px}.process{grid-template-columns:1fr 1fr}.report{grid-template-columns:1fr}.report-item:nth-child(odd){border-right:0}.report-item:nth-last-child(2){border-bottom:1px solid var(--line)}footer{display:block;line-height:2.1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="#">0xs4h4<span>.</span></a><nav><a href="#services">Services</a><a href="#approach">Approach</a><a href="#engagement">Engagement</a><a class="nav-cta" href="https://twitter.com/0xs4h4" target="_blank" rel="noopener">LET'S TALK ↗</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<div class="eyebrow">Independent security testing</div>
+<h1>Look beyond<br>the <span>surface.</span></h1>
+<p class="hero-copy">I help organisations understand where their applications are exposed — through focused security testing, practical validation and findings that make sense to the people fixing them.</p>
+<div class="actions"><a class="button" href="https://twitter.com/0xs4h4" target="_blank" rel="noopener">Discuss an assessment ↗</a><a class="button ghost" href="#services">Explore capabilities ↓</a></div>
+<div class="hero-meta"><span>Web applications</span><span>API security</span><span>Vulnerability assessment</span></div>
+</div>
+<div class="visual">
+<div class="visual-head"><span>SECURITY REVIEW / 0X-01</span><span class="status">● ACTIVE MINDSET</span></div>
+<div class="map">
+<svg viewBox="0 0 440 235" fill="none" aria-hidden="true">
+<path d="M28 178L112 112L190 145L260 58L405 91" stroke="#8aaeff" stroke-opacity=".65" stroke-width="1.2" stroke-dasharray="4 6"/>
+<path d="M112 112L145 36L260 58L322 188L405 91" stroke="#c8f169" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 7"/>
+<circle cx="28" cy="178" r="5" fill="#c8f169"/><circle cx="112" cy="112" r="6" fill="#8aaeff"/><circle cx="190" cy="145" r="4" fill="#8aaeff"/><circle cx="260" cy="58" r="7" fill="#c8f169"/><circle cx="405" cy="91" r="5" fill="#8aaeff"/><circle cx="322" cy="188" r="4" fill="#8aaeff"/><circle cx="145" cy="36" r="4" fill="#8aaeff"/>
+<circle cx="260" cy="58" r="17" stroke="#c8f169" stroke-opacity=".35"/><circle cx="260" cy="58" r="28" stroke="#c8f169" stroke-opacity=".14"/>
+</svg><div class="scanline"></div>
+</div>
+<div class="visual-foot"><div><strong>Think like an attacker.</strong><small>ASSESSMENT WITH INTENT</small></div><div class="code">DISCOVER<br>VALIDATE<br>PRIORITISE</div></div>
+</div>
+</div>
+<section id="services">
+<div class="section-top"><div><div class="section-id">01 — CAPABILITIES</div><h2 class="section-title">Where I can help.</h2></div><p class="section-desc">Security assessments designed around the technologies you operate and the risks you need to understand.</p></div>
+<div class="services">
+<article class="service"><div class="num">01 / WEB</div><h3>Web application testing</h3><p>Explore authentication, access control, session management, input handling and weaknesses in application behaviour.</p></article>
+<article class="service"><div class="num">02 / API</div><h3>API security testing</h3><p>Review endpoint exposure, object-level authorisation, data access, validation and business-logic flaws.</p></article>
+<article class="service"><div class="num">03 / EXPOSURE</div><h3>Vulnerability assessment</h3><p>Identify and validate known vulnerabilities and security misconfigurations across agreed systems.</p></article>
+</div>
+</section>
+<section id="engagement">
+<div class="section-top"><div><div class="section-id">02 — ENGAGEMENT OPTIONS</div><h2 class="section-title">The right depth.<br>For the right objective.</h2></div><p class="section-desc">Every engagement starts with an agreed scope. Select a testing depth based on the level of assurance and manual investigation required.</p></div>
+<div class="packages">
+<article class="package"><div class="package-label">01 / BASELINE</div><h3>Baseline assessment</h3><div class="depth">DISCOVERY + VALIDATION</div><ul><li>Target and attack-surface discovery</li><li>Automated vulnerability checks</li><li>Manual validation of identified findings</li><li>Prioritised findings report</li></ul><p class="package-note">Establish visibility of common and exposed weaknesses.</p></article>
+<article class="package featured"><div class="package-label">02 / IN-DEPTH</div><h3>In-depth assessment</h3><div class="depth">EXPANDED MANUAL TESTING</div><ul><li>Everything in Baseline</li><li>Deeper application and API logic testing</li><li>Authentication and access-control testing</li><li>Vulnerability chaining and impact analysis</li><li>Detailed technical report and remediation guidance</li></ul><p class="package-note">Go beyond automated checks to investigate how weaknesses combine.</p></article>
+<article class="package"><div class="package-label">03 / COMPREHENSIVE</div><h3>Comprehensive assessment</h3><div class="depth">MAXIMUM AGREED DEPTH</div><ul><li>Everything in In-Depth</li><li>Broader attack-surface coverage within scope</li><li>Advanced business-logic and workflow testing</li><li>Controlled exploitation where authorised</li><li>Retesting of agreed remediated findings</li></ul><p class="package-note">A broader assessment for deeper technical assurance.</p></article>
+</div>
+<p class="section-desc" style="margin-top:18px;max-width:800px">Scope, exclusions, timelines and testing depth are confirmed in writing before work starts. No testing is performed without explicit authorisation.</p>
+</section>
+<section>
+<div class="section-top"><div><div class="section-id">03 — WORKING METHOD</div><h2 class="section-title">A disciplined process.</h2></div><p class="section-desc">A clear engagement from initial scoping through to evidence-led reporting.</p></div>
+<div class="process"><div class="step"><small>STEP 01</small><h3>Scope</h3><p>Agree targets, objectives, exclusions, timeline and written authorisation.</p></div><div class="step"><small>STEP 02</small><h3>Test</h3><p>Perform discovery, automated checks and manual testing within scope.</p></div><div class="step"><small>STEP 03</small><h3>Validate</h3><p>Verify weaknesses, reproducibility and practical impact.</p></div><div class="step"><small>STEP 04</small><h3>Report</h3><p>Present evidence, risk context and remediation guidance.</p></div></div>
+</section>
+<section>
+<div class="section-top"><div><div class="section-id">04 — DELIVERABLES</div><h2 class="section-title">Findings you can act on.</h2></div><p class="section-desc">Technical depth matters. So does making the outcome understandable and useful.</p></div>
+<div class="report"><div class="report-item"><h3>Executive summary</h3><p>A concise view of key observations, risks and overall assessment outcomes.</p></div><div class="report-item"><h3>Technical evidence</h3><p>Reproduction details and supporting evidence for validated findings.</p></div><div class="report-item"><h3>Risk context</h3><p>Severity, exploitability and potential impact explained in practical terms.</p></div><div class="report-item"><h3>Remediation guidance</h3><p>Actionable recommendations to help technical teams address weaknesses.</p></div></div>
+</section>
+<section id="approach" class="approach"><div><div class="section-id">05 — THE APPROACH</div><h2>AI-assisted.<br>Human-directed.</h2></div><p>AI can accelerate repetitive analysis and help organise testing observations. It does not replace technical judgement. Findings are reviewed and validated before being presented as confirmed vulnerabilities. Testing remains guided by the agreed scope and assessment objectives.</p></section>
+<div class="contact"><div><div class="section-id">HAVE A SECURITY QUESTION?</div><h2>Let's make your<br>attack surface clearer.</h2><p>Share a little about your application, API or environment. We can discuss the right testing scope and next steps.</p></div><a class="button" href="https://twitter.com/0xs4h4" target="_blank" rel="noopener">Contact 0xs4h4 ↗</a></div>
+</main>
+<footer><span>© 2026 0xs4h4 — INDEPENDENT SECURITY TESTING</span><span><a href="https://github.com/0xs4h4" target="_blank" rel="noopener">GITHUB ↗</a> &nbsp; / &nbsp; <a href="https://twitter.com/0xs4h4" target="_blank" rel="noopener">X ↗</a></span></footer>
+<p style="font:10px var(--mono);color:#626d7b;line-height:1.8;margin:0 0 30px">Independent practitioner. Engagements are subject to agreed scope and written authorisation. This website does not represent a registered company or certification body.</p>
+</div>
+</body>
+</html>
